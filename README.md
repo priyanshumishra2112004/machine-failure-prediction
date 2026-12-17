@@ -1,5 +1,4 @@
-# machine-failure-prediction
-Predicting machine failures using python and scikit-learn
+
 # Machine Failure Prediction
 
 Predicting machine failures from sensor readings using Python and scikit-learn.
